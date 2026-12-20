@@ -135,3 +135,9 @@ svg {
     opacity: 1;
   }
 }
+
+/* abyss 主題：技能標籤的綠色調暗一階（原本 primary 亮度 92%） */
+[data-theme='abyss'] .badge-primary {
+  --badge-color: oklch(80% 0.2653 125);
+  --badge-fg: oklch(38% 0.2 125);
+}
